@@ -8,4 +8,4 @@
 8. You are now free to delete the `Controllers\WeatherForecastController.cs` file.
 9. Run the application using `dotnet run`. If you navigate to https://localhost:5001/WeatherForecast, you should see a JSON object representing weather forecasts returned from your application.
 
-On the next page, we will refactor our `WeatherForecastController` to use MediatR and separate our logic from our controller.
+In [Query](https://github.com/brandon-irl/ASPCore_CQRS/wiki/Query), we will refactor our `WeatherForecastController` to use MediatR and separate our logic from our controller.
