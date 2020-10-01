@@ -53,4 +53,4 @@ The last thing we have to do is rewrite our `WeatherForecastController` to use M
     }
 ```
 
-See how nice and small it is? We have successfully taken simple HTTP endpoint and moved it's logic into a Query Handler using MediatR. On the next page, let's look at how to handle a simple Command in CQRS.
+See how nice and small it is? We have successfully taken simple HTTP endpoint and moved it's logic into a Query Handler using MediatR. In [Command](https://github.com/brandon-irl/ASPCore_CQRS/wiki/Command), let's look at how to handle a simple Command in CQRS.
