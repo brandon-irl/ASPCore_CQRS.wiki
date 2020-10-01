@@ -1,4 +1,3 @@
-# Setup
 1. Create a new web API project: `dotnet new webapi -n MyNewProject`
 2. Install the MediatR package via NuGet: `dotnet add package MediatR`
 3. Install the MediatR extensions package via NuGet: `dotnet add package MediatR.Extensions.Microsoft.DependencyInjection`
