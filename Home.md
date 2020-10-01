@@ -3,4 +3,4 @@ party [MediatR](https://github.com/jbogard/MediatR) library. CQRS stands for Com
 
 [MediatR](https://github.com/jbogard/MediatR) is a .NET implementation of the mediator pattern, which is a way to decouple the communication between objects. This is really useful in ASP.NET web API projects because it allows us to separate our framework (HTTP and MVC) from our code. Decoupling in this way allows us to create an application that can be accessed in multiple ways, and ASP is just one of them. We can view this approach as MediatR _mediating_ a discussion between HTTP requests and our application.
 
-Let's start by creating our project.
+Let's start by creating our project in [Setup](https://github.com/brandon-irl/ASPCore_CQRS/wiki/Setup).
